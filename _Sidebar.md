@@ -1,8 +1,8 @@
 - **English**
   - [[Home|Home]]
   - Copy20
-    - [[MigrateFromCopyManga|en-copy20-MigrateFromCopyManga]]
+    - [[MigrateFromCopyManga|MigrateFromCopyManga]]
 - **中文**
   - [[首页|Home]]
   - Copy20
-    - [[从拷贝漫画迁移|zh-copy20-MigrateFromCopyManga]]
+    - [[从拷贝漫画迁移|从拷贝漫画迁移]]
